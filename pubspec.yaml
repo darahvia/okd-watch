@@ -1,0 +1,50 @@
+name: camera_overlay_app
+description: A Flutter app that takes pictures with location and time overlay
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Camera functionality
+  camera: ^0.10.5+5
+  
+  # Location services
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # Permissions
+  permission_handler: ^11.0.1
+  
+  # Gallery saving
+  gal: ^2.2.0
+  
+  # File operations
+  path_provider: ^2.1.1
+  
+  # Date formatting
+  intl: ^0.18.1
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  image_path: "assets/images/deped_cam_icon.png"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/deped_logo.png
+    - assets/images/sbfp_logo.png
